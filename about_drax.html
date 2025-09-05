@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+    <style>
+        /* Global styles */
+        body {
+            background: url('backg.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #ffffff; /* Set default text color */
+        }
+        a {
+            text-decoration: none; /* Remove underline from links */
+            color: inherit; /* Inherit color from parent */
+        }
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+        .about__container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent black background for contrast */
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .about__img {
+            text-align: center; /* Center align image on mobile */
+        }
+        .about__img img {
+            max-width: 100%;
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        .about__info {
+            text-align: center; /* Center text on mobile */
+        }
+        .about__subtitle {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        .about__text {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 800px; /* Limit text width */
+        }
+        button {
+            background-color: #4CAF50;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            color: white;
+            font-size: 1rem;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            margin-right: 20px; /* Adjust margin for spacing */
+        }
+        button:hover {
+            background-color: #45a049; /* Darker shade on hover */
+            box-shadow: 0 0 20px rgba(69, 160, 73, 0.6); /* Glowing effect */
+        }
+        button a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .about__container {
+                grid-template-columns: 1fr 1fr; /* Two columns for tablet and desktop */
+            }
+            .about__img {
+                text-align: right; /* Align image to the right on larger screens */
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="about section" id="about">
+        <button><a href="index.html">Home</a></button>
+        <div class="about__container">
+            <div class="about__info">
+                <h2 class="about__subtitle">DRAX ASSISTANT</h2>
+                <p class="about__text">"Drax AI Assistant" is an innovative project developed using Python, HTML, CSS, and Java, aimed at enhancing user productivity through its versatile capabilities. With over 30 live tasks seamlessly integrated, Drax offers an array of functionalities spanning various domains. From managing daily schedules and setting reminders to retrieving real-time weather updates and generating dynamic reports, Drax ensures efficiency in both personal and professional spheres. Its intuitive interface and robust backend empower users to interact effortlessly, leveraging AI-driven insights to streamline workflows and optimize time management.</p>
+            </div>
+            <div class="about__img">
+                <img src="https://img.freepik.com/premium-photo/virtual-assistant-ai-beautiful-woman-aigenerated_935190-53.jpg" alt="About Image">
+            </div>
+        </div>
+        <div class="pop-up">
+            <a href="payments4.html">Download Project</a>
+        </div>
+    </section>
+</body>
+</html>

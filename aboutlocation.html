@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+    <style>
+        /* Global styles */
+        body {
+            background: url('https://png.pngtree.com/background/20230522/original/pngtree-robot-in-the-office-of-an-artificial-intelligence-in-the-middle-picture-image_2689423.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #ffffff; /* Set default text color */
+        }
+        a {
+            text-decoration: none; /* Remove underline from links */
+            color: inherit; /* Inherit color from parent */
+        }
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent background for readability */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin: 20px; /* Add margin to avoid sticking to viewport edges */
+        }
+        .section-title {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 30px;
+            position: relative;
+            animation: slideInFromLeft 1s ease-out;
+        }
+        .about__container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            justify-content: center;
+            margin-top: 50px;
+            animation: fadeIn 1s ease-out;
+        }
+        .about__img {
+            grid-column: 2 / span 1; /* Position image in the second column */
+            text-align: right; /* Align image to the right */
+        }
+        .about__img img {
+            max-width: 100%;
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        .about__info {
+            grid-column: 1 / span 1; /* Position text in the first column */
+            text-align: center; /* Center text */
+        }
+        .about__subtitle {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        .about__text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 800px; /* Limit text width for better readability */
+        }
+        button {
+            background-color: #4CAF50;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            color: white;
+            font-size: 1rem;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            margin-right: 20px; /* Adjust margin for spacing */
+            display: inline-block; /* Ensure button displays inline with text */
+        }
+        button:hover {
+            background-color: #45a049; /* Darker shade on hover */
+            box-shadow: 0 0 20px rgba(69, 160, 73, 0.6); /* Glowing effect */
+        }
+        button a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Pop-up hover effect */
+        .pop-up {
+            position: relative;
+            display: inline-block;
+            overflow: hidden;
+            z-index: 1;
+            margin-top: 20px; /* Add margin to separate from content */
+        }
+        .pop-up::after {
+            content: "";
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            transition: all 0.3s ease;
+        }
+        .pop-up:hover::after {
+            left: 100%;
+        }
+
+        /* Media Queries */
+        @media (max-width: 1024px) {
+            .about__container {
+                grid-template-columns: 1fr; /* Single column layout for tablets */
+                gap: 20px;
+            }
+            .about__img {
+                text-align: center; /* Center image */
+                grid-column: auto; /* Reset grid column */
+            }
+            .about__info {
+                text-align: center; /* Center text */
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 40px 10px;
+            }
+            .about__subtitle {
+                font-size: 1.5rem;
+            }
+            .about__text {
+                font-size: 1rem;
+            }
+            button {
+                font-size: 0.9rem;
+                padding: 10px 20px;
+                margin-right: 0; /* Remove margin on smaller screens */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section {
+                padding: 20px 5px;
+            }
+            .about__subtitle {
+                font-size: 1.25rem;
+            }
+            .about__text {
+                font-size: 0.9rem;
+            }
+            button {
+                font-size: 0.8rem;
+                padding: 8px 16px;
+            }
+            .about__container {
+                gap: 10px; /* Reduce gap for small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="about section" id="about">
+        <button><a href="index.html">Home</a></button>
+        <div class="about__container">
+            <div class="about__info">
+                <h2 class="about__subtitle">Location Tracker</h2>
+                <p class="about__text">The "Mobile Location Tracker" project is a robust application developed using Python, HTML, CSS, and JavaScript, designed to track the real-time location of mobile devices. Leveraging technologies such as GPS and geolocation APIs, this project enables users to monitor the precise location of mobile devices remotely. It provides detailed insights into the device's movement history, geographical coordinates, and location-based data visualization through interactive maps. With a user-friendly interface and responsive design, the Mobile Location Tracker ensures seamless navigation and accessibility across various devices. This project serves as a valuable tool for personal tracking, fleet management, and location-based services, demonstrating the potential of geospatial technology in enhancing mobility and security solutions.</p>
+            </div>
+            <div class="about__img">
+                <img src="https://saggy0823.github.io/Draxdomain/assets/img/phone.avif" alt="About Image">
+            </div>
+        </div>
+        <div class="pop-up">
+            <a href="payments2.html">Download Project</a>
+        </div>
+    </section>
+</body>
+</html>
